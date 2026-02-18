@@ -1,0 +1,42 @@
+.restaurant-details {
+  margin: 20px auto;
+  max-width: 800px;
+}
+
+.food-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin: 20px 0;
+}
+
+.food-item {
+  display: flex;
+  align-items: center;
+  margin: 10px;
+  padding: 10px;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.3);
+  width: 100%;
+  max-width: 800px;
+}
+
+.food-details {
+  flex-grow: 1;
+  text-align: left;
+}
+
+.food-quantity {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.checkout-button {
+  background-color: #4CAF50;
+  border: none;
+  color: white;
+  padding: 12px 24px;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 4px;
+}

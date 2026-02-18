@@ -1,0 +1,40 @@
+:host {
+  display: block;
+}
+
+.header {
+  background-color: #2196f3; /* blue header */
+  color: white;
+  padding: 12px 16px;
+}
+
+.header-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between; /* app name left, avatar right */
+}
+
+.header-logo {
+  margin: 0; /* remove default h1 margin */
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.user-avatar {
+  display: flex;
+  align-items: center;
+}
+
+.user-avatar img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-right: 10px;
+  display: block;
+}
+
+.username {
+  font-size: 14px;
+  font-weight: bold;
+}
