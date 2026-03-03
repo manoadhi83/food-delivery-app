@@ -40,6 +40,7 @@ export class Restaurant implements OnInit  {
     .subscribe(restaurants => {
   console.log('Fetched restaurants:', restaurants);
   this.restaurantList = restaurants;
+   this.cdr.detectChanges();
 });
 }
   getRandomNumber(min: number, max: number): number {
